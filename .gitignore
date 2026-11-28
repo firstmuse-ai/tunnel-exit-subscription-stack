@@ -1,0 +1,5 @@
+.env
+.secrets/
+sub-link.txt
+sub-qr.png
+__pycache__/

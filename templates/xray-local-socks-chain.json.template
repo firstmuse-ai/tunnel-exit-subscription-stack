@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","port":"<LOCAL_SOCKS_PORT>","protocol":"socks","settings":{"auth":"noauth","udp":true},"tag":"socks-in"}],"log":{"loglevel":"warning"},"outbounds":[{"protocol":"socks","settings":{"servers":[{"address":"127.0.0.1","port":"<FWD_PORT>"}]},"tag":"via-tunnel"}]}

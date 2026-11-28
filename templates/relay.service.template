@@ -1,0 +1,12 @@
+[Unit]
+Description=<RELAY_NAME> relay (VLESS WS in, exit out)
+After=network.target
+
+[Service]
+ExecStart=/opt/xray-relay/xray run -c /opt/<RELAY_NAME>/config.json
+User=root
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
